@@ -1,0 +1,7 @@
+ray[rllib]
+torch
+numpy
+gymnasium
+pettingzoo
+poke-env
+tensorboard
